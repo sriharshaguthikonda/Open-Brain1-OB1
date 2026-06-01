@@ -1,0 +1,158 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/Open-Brain1-OB1",
+    "generatedAt":  "2026-06-01T06:21:29.3874973Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  21,
+    "totalBytes":  22715428,
+    "maps":  [
+                 {
+                     "name":  "claude/document-repo-overview-GeGDa",
+                     "ref":  "refs/remotes/origin/claude/document-repo-overview-GeGDa",
+                     "commit":  "a8c5ce65bbeb07f04146f26db87a709afafda6cf",
+                     "path":  ".repo-intel/branches/remote-origin/claude-document-repo-overview-gegda__a8c5ce65bbeb/repo-map-full.json",
+                     "bytes":  434701
+                 },
+                 {
+                     "name":  "claude/open-brain-skill-directory-e3bTx",
+                     "ref":  "refs/remotes/origin/claude/open-brain-skill-directory-e3bTx",
+                     "commit":  "ec6982523860d8dc5b7d22bd26524df45b90cd21",
+                     "path":  ".repo-intel/branches/remote-origin/claude-open-brain-skill-directory-e3btx__ec6982523860/repo-map-full.json",
+                     "bytes":  2632715
+                 },
+                 {
+                     "name":  "claude/test-claude-review-GeGDa",
+                     "ref":  "refs/remotes/origin/claude/test-claude-review-GeGDa",
+                     "commit":  "c12c0f00ec2a1b0854905fcd207aac10ef4b3520",
+                     "path":  ".repo-intel/branches/remote-origin/claude-test-claude-review-gegda__c12c0f00ec2a/repo-map-full.json",
+                     "bytes":  429289
+                 },
+                 {
+                     "name":  "codex/add-skills-category",
+                     "ref":  "refs/remotes/origin/codex/add-skills-category",
+                     "commit":  "c7a56173fc5438beeb6092fdcce2dd73229b8020",
+                     "path":  ".repo-intel/branches/remote-origin/codex-add-skills-category__c7a56173fc54/repo-map-full.json",
+                     "bytes":  1637724
+                 },
+                 {
+                     "name":  "contrib/jonathanedwards/oauth-mcp-hardening",
+                     "ref":  "refs/remotes/origin/contrib/jonathanedwards/oauth-mcp-hardening",
+                     "commit":  "370b4762f98f4a5d5e00a2b6c679b03035e99e1c",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-jonathanedwards-oauth-mcp-hardening__370b4762f98f/repo-map-full.json",
+                     "bytes":  2031279
+                 },
+                 {
+                     "name":  "contrib/jonathanedwards/ob1-catalog-generator",
+                     "ref":  "refs/remotes/origin/contrib/jonathanedwards/ob1-catalog-generator",
+                     "commit":  "0a6d05c804dabdca777953ff2f4f38f2be912e47",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-jonathanedwards-ob1-catalog-generator__0a6d05c804da/repo-map-full.json",
+                     "bytes":  2687325
+                 },
+                 {
+                     "name":  "contrib/jonathanedwards/ob1-compatibility-catalog",
+                     "ref":  "refs/remotes/origin/contrib/jonathanedwards/ob1-compatibility-catalog",
+                     "commit":  "41e86b7c433f9107167f30bb156e61eb3f7fe6f7",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-jonathanedwards-ob1-compatibility-catalog__41e86b7c433f/repo-map-full.json",
+                     "bytes":  2669069
+                 },
+                 {
+                     "name":  "contrib/jonathanedwards/sensitive-data-redaction",
+                     "ref":  "refs/remotes/origin/contrib/jonathanedwards/sensitive-data-redaction",
+                     "commit":  "626710be3ed36b518371924e9c6842291f000fae",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-jonathanedwards-sensitive-data-redaction__626710be3ed3/repo-map-full.json",
+                     "bytes":  1810878
+                 },
+                 {
+                     "name":  "contrib/matthallett/core-mcp-dedup-fallback",
+                     "ref":  "refs/remotes/origin/contrib/matthallett/core-mcp-dedup-fallback",
+                     "commit":  "473f65b8ec002032eac688e22c980c476d185f9a",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett-core-mcp-dedup-fallback__473f65b8ec00/repo-map-full.json",
+                     "bytes":  650222
+                 },
+                 {
+                     "name":  "contrib/matthallett/dashboard-review-fixes",
+                     "ref":  "refs/remotes/origin/contrib/matthallett/dashboard-review-fixes",
+                     "commit":  "5ea6383ecf0d4adf2e2b2fd80aad9214b72145ab",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett-dashboard-review-fixes__5ea6383ecf0d/repo-map-full.json",
+                     "bytes":  706618
+                 },
+                 {
+                     "name":  "contrib/matthallett/docs-gmail-import-discovery",
+                     "ref":  "refs/remotes/origin/contrib/matthallett/docs-gmail-import-discovery",
+                     "commit":  "c50b1d2a5b811799ace5053dc2e069dd478fac20",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett-docs-gmail-import-discovery__c50b1d2a5b81/repo-map-full.json",
+                     "bytes":  606234
+                 },
+                 {
+                     "name":  "contrib/matthallett/gmail-direct-supabase",
+                     "ref":  "refs/remotes/origin/contrib/matthallett/gmail-direct-supabase",
+                     "commit":  "a84ec785373d923c01b5ea795de0e62875bcf647",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett-gmail-direct-supabase__a84ec785373d/repo-map-full.json",
+                     "bytes":  619695
+                 },
+                 {
+                     "name":  "contrib/matthallett/workflow-automation",
+                     "ref":  "refs/remotes/origin/contrib/matthallett/workflow-automation",
+                     "commit":  "137eed7b6d1dacea5f7b644cbb75bd431ad085fd",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett-workflow-automation__137eed7b6d1d/repo-map-full.json",
+                     "bytes":  651868
+                 },
+                 {
+                     "name":  "contrib/matthallett1/email-import",
+                     "ref":  "refs/remotes/origin/contrib/matthallett1/email-import",
+                     "commit":  "7cebecf435df0687bb69faf603c09f83a7cc340a",
+                     "path":  ".repo-intel/branches/remote-origin/contrib-matthallett1-email-import__7cebecf435df/repo-map-full.json",
+                     "bytes":  570244
+                 },
+                 {
+                     "name":  "fix/review-workflow-docs-prs",
+                     "ref":  "refs/remotes/origin/fix/review-workflow-docs-prs",
+                     "commit":  "d92a3d3d1c0d99705a38e34a269bf420eb9d8e4a",
+                     "path":  ".repo-intel/branches/remote-origin/fix-review-workflow-docs-prs__d92a3d3d1c0d/repo-map-full.json",
+                     "bytes":  83044
+                 },
+                 {
+                     "name":  "infra/admin-review-workflow",
+                     "ref":  "refs/remotes/origin/infra/admin-review-workflow",
+                     "commit":  "38d07e3683b4f90294edfd0b623e3a5b2842b913",
+                     "path":  ".repo-intel/branches/remote-origin/infra-admin-review-workflow__38d07e3683b4/repo-map-full.json",
+                     "bytes":  451397
+                 },
+                 {
+                     "name":  "infra/soul-check",
+                     "ref":  "refs/remotes/origin/infra/soul-check",
+                     "commit":  "53ec287b62825318fee762dfea7d80f45e3b6330",
+                     "path":  ".repo-intel/branches/remote-origin/infra-soul-check__53ec287b6282/repo-map-full.json",
+                     "bytes":  469592
+                 },
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "7bbc37e274d1b3cbfbd35049f7174a46042765e9",
+                     "path":  ".repo-intel/branches/remote-origin/main__7bbc37e274d1/repo-map-full.json",
+                     "bytes":  3115966
+                 },
+                 {
+                     "name":  "phase1/governance-and-schema",
+                     "ref":  "refs/remotes/origin/phase1/governance-and-schema",
+                     "commit":  "3b0dfe0f002bb49a5381de834db8b7f85235b663",
+                     "path":  ".repo-intel/branches/remote-origin/phase1-governance-and-schema__3b0dfe0f002b/repo-map-full.json",
+                     "bytes":  64355
+                 },
+                 {
+                     "name":  "phase2/getting-started-guide",
+                     "ref":  "refs/remotes/origin/phase2/getting-started-guide",
+                     "commit":  "0d22751ede0411392de8da59e4d96a83912a3b4e",
+                     "path":  ".repo-intel/branches/remote-origin/phase2-getting-started-guide__0d22751ede04/repo-map-full.json",
+                     "bytes":  236626
+                 },
+                 {
+                     "name":  "phase3/ci-workflows",
+                     "ref":  "refs/remotes/origin/phase3/ci-workflows",
+                     "commit":  "dd38a965b911e1e48e6393e2f06d202711d833aa",
+                     "path":  ".repo-intel/branches/remote-origin/phase3-ci-workflows__dd38a965b911/repo-map-full.json",
+                     "bytes":  83065
+                 }
+             ]
+}
